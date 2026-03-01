@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>It gets better</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: whitesmoke;   
+      font-family: 'Segoe UI', 'Courier New', Courier, monospace, system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      align-items: center;   
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+
+    .prevention-card {
+      max-width: 820px;  
+      width: 100%;
+      background-color: blue;
+      border-radius: 32px;
+      box-shadow: 0 20px 40px -10px rgba(255, 0, 0, 0.25);
+      border: 1px solid green;
+      min-height: 480px;
+    }
+
+    h1 {  /* the main heading  */
+      font-size: 2.4rem;
+      color: black;
+      margin-bottom: 0.25rem;
+      border-left: 6px solid grey;
+      padding-left: 1.2rem;
+    }
+
+    .sub {
+      font-size: 1.2rem;
+      font-weight: 350;
+      color: purple;
+      margin-bottom: 2rem;
+      padding-left: 1.8rem;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="prevention-card">
+    <h1>Love exists in the littliest of things</h1>
+    <div class="sub">•  •  •  reaching out is a sign of strength</div>
+
+    <div class="image-wrap">
+      <img 
+        src="console.jpeg"  
+        alt="gentle hope over your body and soul"
+        style="background: plum;
+                border-radius: 16px;
+                width: 100%;
+                height: auto;
+                display: block;
+                margin-bottom: 0.5rem;"
+      <div class="img-caption">The day is brighter with your presence</div>
+    </div>
+    <div class="quote-block">
+      <div class="quote-text">
+        You are valuable. You are important. You are not alone in this world.
+      </div>
+      <div class="quote-author">— unknown, but whispered by many who care</div>
+    </div>
+
+    <!-- a couple of extra short quotes in a row (centered, with flexible width) -->
+    <div class="quote-row">
+      <div class="quote-mini"><span>🫂</span> “Even the darkest night will end and the sun will rise.” </div>
+      <div class="quote-mini"><span>🌱</span> “Hope is a seed; water it with one small call.” </div>
+      <div class="quote-mini"><span>💬</span> “You don’t have to see the whole staircase, just the first step.” </div>
+    </div>
+
+    <!-- === INTRODUCTION TO HTML LINKS SECTION === -->
+    <div class="links-section">
+      <div class="links-intro">
+        <!-- this is the educational part: simple inline link explaining <a> tag -->
+        🌐 <strong>HTML links (&lt;a&gt;)</strong> connect you to resources, just like these:
+      </div>
+      
+      <!-- actual helpful links – each uses absolute URL and opens safely -->
+      <div class="help-links">
+        <a href="https://988lifeline.org/" target="_blank" rel="noopener">📞 988 Suicide & Crisis Lifeline</a>
+        <a href="https://www.crisistextline.org/" target="_blank" rel="noopener">💬 Crisis Text Line (HOME)</a>
+        <a href="https://www.thetrevorproject.org/" target="_blank" rel="noopener">🏳️‍🌈 Trevor Project</a>
+        <a href="https://www.iasp.info/" target="_blank" rel="noopener">🌍 IASP (resources)</a>
+      </div>
+
+      <!-- extra example showing relative link (dummy) to illustrate <a> usage -->
+      <p style="margin-top: 2rem; font-size: 1rem; color: #2a5e72; background: #e1f0fa99; padding: 0.5rem 1rem; border-radius: 60px;">
+        🔍 this is an introduction: an <a href="#" style="color: #114c62; font-weight: 600;">internal placeholder link (#)</a> shows how relative paths work.
+        all links here demonstrate the <code style="background:#deecf2; padding:2px 6px;">&lt;a href=&quot;...&quot;&gt;</code> tag.
+      </p>
+    </div>
+
+    <!-- quiet reminder that links also lead to listening ears -->
+    <div class="footnote">
+      ✦ if you’re struggling, those links are a door to someone who will listen ✦ <br />
+      or <a href="#">talk to a friend (example relative link)</a> • <a href="https://www.nimh.nih.gov/health/find-help" target="_blank">more resources</a>
+    </div>
+  </div>
+
+  <!-- simple message to reinforce purpose (still within background) -->
+  <p style="max-width:760px; margin-top: 1rem; font-size: 0.95rem; color: #1e5063; text-align: center;">
+    ⬩ you matter. this page is a small reminder — the html link introduction shows how anchor tags connect to support. ⬩
+  </p>
+</body>
+</html>
